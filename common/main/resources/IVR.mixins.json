@@ -18,8 +18,6 @@
     "TrainSimulateOptimizeMixin",
     "TrainCalculateCarOptimizeMixin",
     "RenderTrainsLoopOptimizeForgeMixin",
-    "BlockEntityRenderOptimizeMixin",
-    "BlockEntityCullDebugOverlayMixin",
     "LiftRenderOptimizeMixin",
     "DynamicResourceRemoveMixin"
   ],
